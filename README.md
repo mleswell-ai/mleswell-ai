@@ -2,7 +2,20 @@
 
 I lead measured, governed AI adoption, and I build the tools that work needs with an LLM as pair-programmer. Everything below runs on synthetic data and was tested before anything was claimed about it.
 
-### Try one in 30 seconds
+### AI Adoption Control Tower
+
+<table>
+<tr>
+<td width="30%"><a href="https://mleswell-ai.github.io/ai-adoption-control-tower/site/"><img src="https://raw.githubusercontent.com/mleswell-ai/mleswell-ai/main/assets/control-tower.png" alt="Control Tower steering pack leading with one decision: approve or reject the Finance intervention plan, with the three decisions needed this week"></a></td>
+<td><b>AI Adoption Control Tower</b> &nbsp;<sub>FEATURED</sub><br>
+A steering group used to get a usage chart. Now it gets one decision a week, such as "approve or reject the Finance intervention plan", with the evidence for and against, held for a named approver. Produced by a governed multi-agent system (one orchestrator, investigator agents, an independent reviewer) inside a rules-based workflow. Evaluated against a fixed workflow and a single agent with a method fixed in advance: the result was inconclusive, and is reported as measured.<br>
+<a href="https://github.com/mleswell-ai/ai-adoption-control-tower"><b>Repository</b></a> | <a href="https://mleswell-ai.github.io/ai-adoption-control-tower/site/">Static demo</a> | <a href="https://github.com/mleswell-ai/ai-adoption-control-tower/blob/main/docs/EVALUATION.md">Evaluation summary</a> | <a href="https://github.com/mleswell-ai/ai-adoption-control-tower/blob/main/docs/run-data/RESULTS.md">Run report</a> | 782 tests pass</td>
+</tr>
+</table>
+
+Next: the same design on Microsoft Copilot Studio.
+
+### Standalone tools
 
 Each demo opens in your browser on a worked example. Nothing to install, no sign-in, no real data.
 
@@ -28,16 +41,6 @@ A free, browser-only analytics app for a job usually done by paid subscription t
 </table>
 
 **Research synthesis skill** - a skill for Claude that makes an evidence review show its working: the sources, how many independent studies agree, and how sure you can be. [Worked example](https://github.com/mleswell-ai/research-synthesis-skill/tree/main/examples/copilot-time-saving) | [Code](https://github.com/mleswell-ai/research-synthesis-skill) | 55 tests
-
-### In build: AI Adoption Control Tower
-
-A weekly decision pack for an AI steering group, produced by a governed multi-agent system (one orchestrator, investigator agents, an independent reviewer) inside a rules-based workflow. Rules set the risk tiers and do the arithmetic, a named person approves, and every decision is logged.
-
-| Stage | Status |
-| --- | --- |
-| Version 1: fixed workflow | Built. 233 automated tests pass. |
-| Version 2: agent runtime, investigator and reviewer | In build. |
-| Evaluation: version 2 against version 1 and against a single agent | Method fixed before any version 2 code was written. Not yet run. The code and results will be published together, whichever way the comparison falls. |
 
 ### How I build
 
