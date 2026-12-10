@@ -1,6 +1,13 @@
 ## AI adoption and change lead who builds working AI tools
 
-I lead measured, governed AI adoption, and I build the tools that work needs with an LLM as pair-programmer. Everything below runs on synthetic data and was tested before anything was claimed about it.
+I help organisations adopt AI safely and measurably - governance, capability, change and measurement - and I build working tools that show how.
+
+### What I bring to an AI adoption role
+
+- **Governance and risk**: published rules set risk tiers, a named person signs off, every decision is logged.
+- **Capability building**: assessing what people actually do with AI at work, not course attendance or self-rating.
+- **Adoption measurement**: turning usage data into a clear finding a leadership team can act on.
+- **Change and stakeholder decisions**: giving a steering group one decision a week, with the evidence for and against.
 
 ### AI Adoption Control Tower
 
@@ -8,12 +15,17 @@ I lead measured, governed AI adoption, and I build the tools that work needs wit
 <tr>
 <td width="30%"><a href="https://mleswell-ai.github.io/ai-adoption-control-tower/site/"><img src="https://raw.githubusercontent.com/mleswell-ai/mleswell-ai/main/assets/control-tower.png" alt="Control Tower steering pack leading with one decision: approve or reject the Finance intervention plan, with the three decisions needed this week"></a></td>
 <td><b>AI Adoption Control Tower</b> &nbsp;<sub>FEATURED</sub><br>
-A steering group used to get a usage chart. Now it gets one decision a week, such as "approve or reject the Finance intervention plan", with the evidence for and against, held for a named approver. Produced by a governed multi-agent system (one orchestrator, investigator agents, an independent reviewer) inside a rules-based workflow. Evaluated against a fixed workflow and a single agent with a method fixed in advance: the result was inconclusive, and is reported as measured.<br>
+Instead of another usage chart, a steering group gets one decision a week, such as "approve or reject the Finance intervention plan", with the evidence for and against, for a named approver. Set in Fictional Services, an invented firm.<br>
+&bull; A named person approves every consequential decision, and every decision is logged.<br>
+&bull; Rules, not the model, set risk tiers.<br>
+&bull; Adoption is measured from usage data; a change management agent drafts the intervention plan.<br>
+&bull; Under the hood: an orchestrator, investigator agents and an independent reviewer in a rules-based workflow.<br>
+Benchmarked against a fixed workflow and a single-agent baseline, using an evaluation method fixed before any run.<br>
 <a href="https://github.com/mleswell-ai/ai-adoption-control-tower"><b>Repository</b></a> | <a href="https://mleswell-ai.github.io/ai-adoption-control-tower/site/">Static demo</a> | <a href="https://github.com/mleswell-ai/ai-adoption-control-tower/blob/main/docs/EVALUATION.md">Evaluation summary</a> | <a href="https://github.com/mleswell-ai/ai-adoption-control-tower/blob/main/docs/run-data/RESULTS.md">Run report</a> | 782 tests pass</td>
 </tr>
 </table>
 
-Next: the same design on Microsoft Copilot Studio.
+Built to transfer: rules, data and tests are platform-neutral, so the design can move to Microsoft Copilot Studio - that is the next build.
 
 ### Standalone tools
 
@@ -44,7 +56,6 @@ A free, browser-only analytics app for a job usually done by paid subscription t
 
 ### How I build
 
-- **Product-owned by me**, with an LLM as pair-programmer: I make the design decisions and decide what counts as working.
+- **Designed and owned by me**: I set the design, the governance and the definition of done, and use AI-assisted coding to build it.
 - **Synthetic data only**: every organisation and person in a demo is fictional.
 - **Tests before claims**: a figure appears only if a test or a measured run produced it.
-- **Governance by design**: rules decide risk, a named person approves, and decisions are logged.
